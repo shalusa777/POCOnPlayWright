@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Basic Suite">
+
+	<listeners>
+		<listener
+			class-name="com.qa.unity.listeners.ExtentReportListener" />
+	</listeners>
+
+	<test name="Dashboard Tests">
+		<classes>
+			<class name="com.qa.unity.tests.DashboardTest"></class>
+		</classes>
+	</test>
+
+	<test name="SignInPage Tests">
+		<classes>
+			<class name="com.qa.unity.tests.SignInPageTest"></class>
+		</classes>
+	</test>
+
+	<test name="HomePage Tests">
+		<classes>
+			<class name="com.qa.unity.tests.HomePageTest"></class>
+		</classes>
+	</test>
+
+	<test name="TimeSheetPage Tests">
+		<classes>
+			<class name="com.qa.unity.tests.TimeSheetPageTest"></class>
+		</classes>
+	</test>
+
+
+
+
+
+
+</suite>

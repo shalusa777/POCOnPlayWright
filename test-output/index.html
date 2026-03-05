@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+  <meta charset='utf-8'>
+  <title>TestNG reports</title>
+
+    <link type="text/css" href="testng-reports1.css" rel="stylesheet" id="ultra" />
+    <link type="text/css" href="testng-reports.css" rel="stylesheet" id="retro" disabled="false"/>
+    <script type="text/javascript" src="jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="testng-reports.js"></script>
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script type='text/javascript'>
+      google.load('visualization', '1', {packages:['table']});
+      google.setOnLoadCallback(drawTable);
+      var suiteTableInitFunctions = new Array();
+      var suiteTableData = new Array();
+    </script>
+    <!--
+      <script type="text/javascript" src="jquery-ui/js/jquery-ui-1.8.16.custom.min.js"></script>
+     -->
+  </head>
+
+  <body>    <div class="top-banner-root">
+      <span class="top-banner-title-font">Test results</span>
+      <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
+      <br/>
+      <span class="top-banner-font-1">1 suite</span>
+    </div> <!-- top-banner-root -->
+    <div class="navigator-root">
+      <div class="navigator-suite-header">
+        <span>All suites</span>
+        <a href="#" title="Collapse/expand all the suites" class="collapse-all-link">
+          <img src="collapseall.gif" class="collapse-all-icon">
+          </img> <!-- collapse-all-icon -->
+        </a> <!-- collapse-all-link -->
+      </div> <!-- navigator-suite-header -->
+      <div class="suite">
+        <div class="rounded-window">
+          <div class="suite-header light-rounded-window-top">
+            <a href="#" panel-name="suite-Basic_Suite" class="navigator-link">
+              <span class="suite-name border-passed">Basic Suite</span>
+            </a> <!-- navigator-link -->
+          </div> <!-- suite-header light-rounded-window-top -->
+          <div class="navigator-suite-content">
+            <div class="suite-section-title">
+              <span>Info</span>
+            </div> <!-- suite-section-title -->
+            <div class="suite-section-content">
+              <ul>
+                <li>
+                  <a href="#" panel-name="test-xml-Basic_Suite" class="navigator-link ">
+                    <span>C:\Users\ShaliniSingh\Documents\UnityPOCUsingPlaywright\POCOnUnityPortal\src\test\resources\testRunners\testng_smoke.xml</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="testlist-Basic_Suite" class="navigator-link ">
+                    <span class="test-stats">4 tests</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="group-Basic_Suite" class="navigator-link ">
+                    <span>0 groups</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="times-Basic_Suite" class="navigator-link ">
+                    <span>Times</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="reporter-Basic_Suite" class="navigator-link ">
+                    <span>Reporter output</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="ignored-methods-Basic_Suite" class="navigator-link ">
+                    <span>Ignored methods</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="chronological-Basic_Suite" class="navigator-link ">
+                    <span>Chronological view</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+              </ul>
+            </div> <!-- suite-section-content -->
+            <div class="result-section">
+              <div class="suite-section-title">
+                <span>Results</span>
+              </div> <!-- suite-section-title -->
+              <div class="suite-section-content">
+                <ul>
+                  <li>
+                    <span class="method-stats">10 methods,   10 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title passed">Passed methods</span>
+                    <span class="show-or-hide-methods passed">
+                      <a href="#" panel-name="suite-Basic_Suite" class="hide-methods passed suite-Basic_Suite"> (hide)</a> <!-- hide-methods passed suite-Basic_Suite -->
+                      <a href="#" panel-name="suite-Basic_Suite" class="show-methods passed suite-Basic_Suite"> (show)</a> <!-- show-methods passed suite-Basic_Suite -->
+                    </span>
+                    <div class="method-list-content passed suite-Basic_Suite">
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Basic_Suite" title="com.qa.unity.tests.DashboardTest" class="method navigator-link" hash-for-method="verifyClassRoomLink">verifyClassRoomLink</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Basic_Suite" title="com.qa.unity.tests.HomePageTest" class="method navigator-link" hash-for-method="verifyCompanyHeading">verifyCompanyHeading</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Basic_Suite" title="com.qa.unity.tests.DashboardTest" class="method navigator-link" hash-for-method="verifyECommercePageContent">verifyECommercePageContent</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Basic_Suite" title="com.qa.unity.tests.HomePageTest" class="method navigator-link" hash-for-method="verifyHolidayListContent">verifyHolidayListContent</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Basic_Suite" title="com.qa.unity.tests.HomePageTest" class="method navigator-link" hash-for-method="verifyHolidayListVisibility">verifyHolidayListVisibility</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Basic_Suite" title="com.qa.unity.tests.HomePageTest" class="method navigator-link" hash-for-method="verifyNavigationLink">verifyNavigationLink</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Basic_Suite" title="com.qa.unity.tests.DashboardTest" class="method navigator-link" hash-for-method="verifySearch">verifySearch</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Basic_Suite" title="com.qa.unity.tests.SignInPageTest" class="method navigator-link" hash-for-method="verifySignInEmailField">verifySignInEmailField</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Basic_Suite" title="com.qa.unity.tests.DashboardTest" class="method navigator-link" hash-for-method="verifySignInLinkPresence">verifySignInLinkPresence</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Basic_Suite" title="com.qa.unity.tests.TimeSheetPageTest" class="method navigator-link" hash-for-method="verifyWeeklyTimesheetButton">verifyWeeklyTimesheetButton</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content passed suite-Basic_Suite -->
+                  </li>
+                </ul>
+              </div> <!-- suite-section-content -->
+            </div> <!-- result-section -->
+          </div> <!-- navigator-suite-content -->
+        </div> <!-- rounded-window -->
+      </div> <!-- suite -->
+    </div> <!-- navigator-root -->
+    <div class="wrapper">
+      <div class="main-panel-root">
+        <div panel-name="suite-Basic_Suite" class="panel Basic_Suite">
+          <div class="suite-Basic_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.qa.unity.tests.TimeSheetPageTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyWeeklyTimesheetButton">
+                  </a> <!-- verifyWeeklyTimesheetButton -->
+                  <span class="method-name">verifyWeeklyTimesheetButton</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Basic_Suite-class-passed -->
+          <div class="suite-Basic_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.qa.unity.tests.DashboardTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyClassRoomLink">
+                  </a> <!-- verifyClassRoomLink -->
+                  <span class="method-name">verifyClassRoomLink</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyECommercePageContent">
+                  </a> <!-- verifyECommercePageContent -->
+                  <span class="method-name">verifyECommercePageContent</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifySearch">
+                  </a> <!-- verifySearch -->
+                  <span class="method-name">verifySearch</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifySignInLinkPresence">
+                  </a> <!-- verifySignInLinkPresence -->
+                  <span class="method-name">verifySignInLinkPresence</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Basic_Suite-class-passed -->
+          <div class="suite-Basic_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.qa.unity.tests.SignInPageTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifySignInEmailField">
+                  </a> <!-- verifySignInEmailField -->
+                  <span class="method-name">verifySignInEmailField</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Basic_Suite-class-passed -->
+          <div class="suite-Basic_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.qa.unity.tests.HomePageTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyCompanyHeading">
+                  </a> <!-- verifyCompanyHeading -->
+                  <span class="method-name">verifyCompanyHeading</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyHolidayListContent">
+                  </a> <!-- verifyHolidayListContent -->
+                  <span class="method-name">verifyHolidayListContent</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyHolidayListVisibility">
+                  </a> <!-- verifyHolidayListVisibility -->
+                  <span class="method-name">verifyHolidayListVisibility</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyNavigationLink">
+                  </a> <!-- verifyNavigationLink -->
+                  <span class="method-name">verifyNavigationLink</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Basic_Suite-class-passed -->
+        </div> <!-- panel Basic_Suite -->
+        <div panel-name="test-xml-Basic_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">C:\Users\ShaliniSingh\Documents\UnityPOCUsingPlaywright\POCOnUnityPortal\src\test\resources\testRunners\testng_smoke.xml</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <pre>
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
+&lt;suite name=&quot;Basic Suite&quot;&gt;
+  &lt;listeners&gt;
+    &lt;listener class-name=&quot;com.qa.unity.listeners.ExtentReportListener&quot;/&gt;
+  &lt;/listeners&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Dashboard Tests&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;com.qa.unity.tests.DashboardTest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Dashboard Tests --&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;SignInPage Tests&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;com.qa.unity.tests.SignInPageTest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- SignInPage Tests --&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;HomePage Tests&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;com.qa.unity.tests.HomePageTest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- HomePage Tests --&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;TimeSheetPage Tests&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;com.qa.unity.tests.TimeSheetPageTest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- TimeSheetPage Tests --&gt;
+&lt;/suite&gt; &lt;!-- Basic Suite --&gt;
+            </pre>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="testlist-Basic_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Tests for Basic Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <ul>
+              <li>
+                <span class="test-name">Dashboard Tests (1 class)</span>
+              </li>
+              <li>
+                <span class="test-name">SignInPage Tests (1 class)</span>
+              </li>
+              <li>
+                <span class="test-name">HomePage Tests (1 class)</span>
+              </li>
+              <li>
+                <span class="test-name">TimeSheetPage Tests (1 class)</span>
+              </li>
+            </ul>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="group-Basic_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Groups for Basic Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="times-Basic_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Times for Basic Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="times-div">
+              <script type="text/javascript">
+suiteTableInitFunctions.push('tableData_Basic_Suite');
+function tableData_Basic_Suite() {
+var data = new google.visualization.DataTable();
+data.addColumn('number', 'Number');
+data.addColumn('string', 'Method');
+data.addColumn('string', 'Class');
+data.addColumn('number', 'Time (ms)');
+data.addRows(10);
+data.setCell(0, 0, 0)
+data.setCell(0, 1, 'verifyWeeklyTimesheetButton')
+data.setCell(0, 2, 'com.qa.unity.tests.TimeSheetPageTest')
+data.setCell(0, 3, 27042);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'verifyHolidayListVisibility')
+data.setCell(1, 2, 'com.qa.unity.tests.HomePageTest')
+data.setCell(1, 3, 23289);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'verifyHolidayListContent')
+data.setCell(2, 2, 'com.qa.unity.tests.HomePageTest')
+data.setCell(2, 3, 18887);
+data.setCell(3, 0, 3)
+data.setCell(3, 1, 'verifySignInEmailField')
+data.setCell(3, 2, 'com.qa.unity.tests.SignInPageTest')
+data.setCell(3, 3, 16629);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'verifyNavigationLink')
+data.setCell(4, 2, 'com.qa.unity.tests.HomePageTest')
+data.setCell(4, 3, 15296);
+data.setCell(5, 0, 5)
+data.setCell(5, 1, 'verifyCompanyHeading')
+data.setCell(5, 2, 'com.qa.unity.tests.HomePageTest')
+data.setCell(5, 3, 2684);
+data.setCell(6, 0, 6)
+data.setCell(6, 1, 'verifyClassRoomLink')
+data.setCell(6, 2, 'com.qa.unity.tests.DashboardTest')
+data.setCell(6, 3, 1612);
+data.setCell(7, 0, 7)
+data.setCell(7, 1, 'verifyECommercePageContent')
+data.setCell(7, 2, 'com.qa.unity.tests.DashboardTest')
+data.setCell(7, 3, 1359);
+data.setCell(8, 0, 8)
+data.setCell(8, 1, 'verifySearch')
+data.setCell(8, 2, 'com.qa.unity.tests.DashboardTest')
+data.setCell(8, 3, 1282);
+data.setCell(9, 0, 9)
+data.setCell(9, 1, 'verifySignInLinkPresence')
+data.setCell(9, 2, 'com.qa.unity.tests.DashboardTest')
+data.setCell(9, 3, 675);
+window.suiteTableData['Basic_Suite']= { tableData: data, tableDiv: 'times-div-Basic_Suite'}
+return data;
+}
+              </script>
+              <span class="suite-total-time">Total running time: 1 minutes</span>
+              <div id="times-div-Basic_Suite">
+              </div> <!-- times-div-Basic_Suite -->
+            </div> <!-- times-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="reporter-Basic_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Reporter output for Basic Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="ignored-methods-Basic_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">0 ignored methods</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="chronological-Basic_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Methods in chronological order</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.qa.unity.tests.DashboardTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(public void com.qa.unity.tests.DashboardTest.verifyClassRoomLink())</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyClassRoomLink</span>
+                <span class="method-start">5410 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">7029 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(public void com.qa.unity.tests.DashboardTest.verifyECommercePageContent())</span>
+                <span class="method-start">7207 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyECommercePageContent</span>
+                <span class="method-start">9866 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">11227 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(public void com.qa.unity.tests.DashboardTest.verifySearch())</span>
+                <span class="method-start">11393 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifySearch</span>
+                <span class="method-start">13693 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">14977 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(public void com.qa.unity.tests.DashboardTest.verifySignInLinkPresence() throws java.lang.Interrupted...)</span>
+                <span class="method-start">15135 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifySignInLinkPresence</span>
+                <span class="method-start">17128 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">17804 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.qa.unity.tests.SignInPageTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(public void com.qa.unity.tests.SignInPageTest.verifySignInEmailField())</span>
+                <span class="method-start">17982 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifySignInEmailField</span>
+                <span class="method-start">27567 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">44198 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.qa.unity.tests.HomePageTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(public void com.qa.unity.tests.HomePageTest.verifyCompanyHeading() throws java.lang.InterruptedExcep...)</span>
+                <span class="method-start">44409 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyCompanyHeading</span>
+                <span class="method-start">72655 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">75341 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(public void com.qa.unity.tests.HomePageTest.verifyHolidayListContent() throws java.lang.InterruptedE...)</span>
+                <span class="method-start">75801 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyHolidayListContent</span>
+                <span class="method-start">85213 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">104101 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(public void com.qa.unity.tests.HomePageTest.verifyHolidayListVisibility() throws java.lang.Interrupt...)</span>
+                <span class="method-start">104316 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyHolidayListVisibility</span>
+                <span class="method-start">114947 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">138237 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(public void com.qa.unity.tests.HomePageTest.verifyNavigationLink() throws java.lang.InterruptedExcep...)</span>
+                <span class="method-start">138430 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyNavigationLink</span>
+                <span class="method-start">149901 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">165198 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.qa.unity.tests.TimeSheetPageTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(public void com.qa.unity.tests.TimeSheetPageTest.verifyWeeklyTimesheetButton())</span>
+                <span class="method-start">165394 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyWeeklyTimesheetButton</span>
+                <span class="method-start">176286 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">203330 ms</span>
+              </div> <!-- configuration-method after -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+      </div> <!-- main-panel-root -->
+    </div> <!-- wrapper -->
+  </body>
+<script type="text/javascript" src="testng-reports2.js"></script>
+</html>

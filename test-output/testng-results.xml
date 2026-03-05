@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="10" passed="10" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-05T13:22:52 IST" name="Basic Suite" finished-at="2026-03-05T13:26:15 IST" duration-ms="203617">
+    <groups>
+    </groups>
+    <test started-at="2026-03-05T13:22:52 IST" name="Dashboard Tests" finished-at="2026-03-05T13:23:10 IST" duration-ms="17994">
+      <class name="com.qa.unity.tests.DashboardTest">
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method)[pri:0, instance:com.qa.unity.tests.DashboardTest@6adbc9d]" started-at="2026-03-05T13:22:52 IST" name="setUp" finished-at="2026-03-05T13:22:57 IST" duration-ms="5408" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.qa.unity.tests.DashboardTest.verifyClassRoomLink()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyClassRoomLink()[pri:0, instance:com.qa.unity.tests.DashboardTest@6adbc9d]" started-at="2026-03-05T13:22:57 IST" name="verifyClassRoomLink" finished-at="2026-03-05T13:22:59 IST" duration-ms="1612" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyClassRoomLink -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.qa.unity.tests.DashboardTest@6adbc9d]" started-at="2026-03-05T13:22:59 IST" name="tearDown" finished-at="2026-03-05T13:22:59 IST" duration-ms="176" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method)[pri:0, instance:com.qa.unity.tests.DashboardTest@6adbc9d]" started-at="2026-03-05T13:22:59 IST" name="setUp" finished-at="2026-03-05T13:23:01 IST" duration-ms="2659" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.qa.unity.tests.DashboardTest.verifyECommercePageContent()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyECommercePageContent()[pri:0, instance:com.qa.unity.tests.DashboardTest@6adbc9d]" started-at="2026-03-05T13:23:01 IST" name="verifyECommercePageContent" finished-at="2026-03-05T13:23:03 IST" duration-ms="1359" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyECommercePageContent -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.qa.unity.tests.DashboardTest@6adbc9d]" started-at="2026-03-05T13:23:03 IST" name="tearDown" finished-at="2026-03-05T13:23:03 IST" duration-ms="165" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method)[pri:0, instance:com.qa.unity.tests.DashboardTest@6adbc9d]" started-at="2026-03-05T13:23:03 IST" name="setUp" finished-at="2026-03-05T13:23:05 IST" duration-ms="2300" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.qa.unity.tests.DashboardTest.verifySearch()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifySearch()[pri:0, instance:com.qa.unity.tests.DashboardTest@6adbc9d]" started-at="2026-03-05T13:23:05 IST" name="verifySearch" finished-at="2026-03-05T13:23:07 IST" duration-ms="1282" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifySearch -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.qa.unity.tests.DashboardTest@6adbc9d]" started-at="2026-03-05T13:23:07 IST" name="tearDown" finished-at="2026-03-05T13:23:07 IST" duration-ms="158" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method)[pri:0, instance:com.qa.unity.tests.DashboardTest@6adbc9d]" started-at="2026-03-05T13:23:07 IST" name="setUp" finished-at="2026-03-05T13:23:09 IST" duration-ms="1993" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.qa.unity.tests.DashboardTest.verifySignInLinkPresence() throws java.lang.InterruptedException]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifySignInLinkPresence()[pri:0, instance:com.qa.unity.tests.DashboardTest@6adbc9d]" started-at="2026-03-05T13:23:09 IST" name="verifySignInLinkPresence" finished-at="2026-03-05T13:23:09 IST" duration-ms="675" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifySignInLinkPresence -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.qa.unity.tests.DashboardTest@6adbc9d]" started-at="2026-03-05T13:23:09 IST" name="tearDown" finished-at="2026-03-05T13:23:10 IST" duration-ms="149" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.qa.unity.tests.DashboardTest -->
+    </test> <!-- Dashboard Tests -->
+    <test started-at="2026-03-05T13:23:10 IST" name="SignInPage Tests" finished-at="2026-03-05T13:23:36 IST" duration-ms="26423">
+      <class name="com.qa.unity.tests.SignInPageTest">
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method)[pri:0, instance:com.qa.unity.tests.SignInPageTest@2f4948e4]" started-at="2026-03-05T13:23:10 IST" name="setUp" finished-at="2026-03-05T13:23:19 IST" duration-ms="9585" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.qa.unity.tests.SignInPageTest.verifySignInEmailField()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifySignInEmailField()[pri:0, instance:com.qa.unity.tests.SignInPageTest@2f4948e4]" started-at="2026-03-05T13:23:19 IST" name="verifySignInEmailField" finished-at="2026-03-05T13:23:36 IST" duration-ms="16629" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifySignInEmailField -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.qa.unity.tests.SignInPageTest@2f4948e4]" started-at="2026-03-05T13:23:36 IST" name="tearDown" finished-at="2026-03-05T13:23:36 IST" duration-ms="206" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.qa.unity.tests.SignInPageTest -->
+    </test> <!-- SignInPage Tests -->
+    <test started-at="2026-03-05T13:23:36 IST" name="HomePage Tests" finished-at="2026-03-05T13:25:37 IST" duration-ms="120980">
+      <class name="com.qa.unity.tests.HomePageTest">
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method)[pri:0, instance:com.qa.unity.tests.HomePageTest@7dcf94f8]" started-at="2026-03-05T13:23:36 IST" name="setUp" finished-at="2026-03-05T13:24:04 IST" duration-ms="28246" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.qa.unity.tests.HomePageTest.verifyCompanyHeading() throws java.lang.InterruptedException]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyCompanyHeading()[pri:0, instance:com.qa.unity.tests.HomePageTest@7dcf94f8]" started-at="2026-03-05T13:24:04 IST" name="verifyCompanyHeading" finished-at="2026-03-05T13:24:07 IST" duration-ms="2684" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCompanyHeading -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.qa.unity.tests.HomePageTest@7dcf94f8]" started-at="2026-03-05T13:24:07 IST" name="tearDown" finished-at="2026-03-05T13:24:07 IST" duration-ms="460" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method)[pri:0, instance:com.qa.unity.tests.HomePageTest@7dcf94f8]" started-at="2026-03-05T13:24:07 IST" name="setUp" finished-at="2026-03-05T13:24:17 IST" duration-ms="9412" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.qa.unity.tests.HomePageTest.verifyHolidayListContent() throws java.lang.InterruptedException]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyHolidayListContent()[pri:0, instance:com.qa.unity.tests.HomePageTest@7dcf94f8]" started-at="2026-03-05T13:24:17 IST" name="verifyHolidayListContent" finished-at="2026-03-05T13:24:36 IST" duration-ms="18887" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyHolidayListContent -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.qa.unity.tests.HomePageTest@7dcf94f8]" started-at="2026-03-05T13:24:36 IST" name="tearDown" finished-at="2026-03-05T13:24:36 IST" duration-ms="214" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method)[pri:0, instance:com.qa.unity.tests.HomePageTest@7dcf94f8]" started-at="2026-03-05T13:24:36 IST" name="setUp" finished-at="2026-03-05T13:24:47 IST" duration-ms="10631" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.qa.unity.tests.HomePageTest.verifyHolidayListVisibility() throws java.lang.InterruptedException]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyHolidayListVisibility()[pri:0, instance:com.qa.unity.tests.HomePageTest@7dcf94f8]" started-at="2026-03-05T13:24:47 IST" name="verifyHolidayListVisibility" finished-at="2026-03-05T13:25:10 IST" duration-ms="23289" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyHolidayListVisibility -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.qa.unity.tests.HomePageTest@7dcf94f8]" started-at="2026-03-05T13:25:10 IST" name="tearDown" finished-at="2026-03-05T13:25:10 IST" duration-ms="193" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method)[pri:0, instance:com.qa.unity.tests.HomePageTest@7dcf94f8]" started-at="2026-03-05T13:25:10 IST" name="setUp" finished-at="2026-03-05T13:25:21 IST" duration-ms="11471" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.qa.unity.tests.HomePageTest.verifyNavigationLink() throws java.lang.InterruptedException]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyNavigationLink()[pri:0, instance:com.qa.unity.tests.HomePageTest@7dcf94f8]" started-at="2026-03-05T13:25:21 IST" name="verifyNavigationLink" finished-at="2026-03-05T13:25:37 IST" duration-ms="15296" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyNavigationLink -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.qa.unity.tests.HomePageTest@7dcf94f8]" started-at="2026-03-05T13:25:37 IST" name="tearDown" finished-at="2026-03-05T13:25:37 IST" duration-ms="190" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.qa.unity.tests.HomePageTest -->
+    </test> <!-- HomePage Tests -->
+    <test started-at="2026-03-05T13:25:37 IST" name="TimeSheetPage Tests" finished-at="2026-03-05T13:26:15 IST" duration-ms="38184">
+      <class name="com.qa.unity.tests.TimeSheetPageTest">
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method)[pri:0, instance:com.qa.unity.tests.TimeSheetPageTest@477b4cdf]" started-at="2026-03-05T13:25:37 IST" name="setUp" finished-at="2026-03-05T13:25:48 IST" duration-ms="10892" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.qa.unity.tests.TimeSheetPageTest.verifyWeeklyTimesheetButton()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyWeeklyTimesheetButton()[pri:0, instance:com.qa.unity.tests.TimeSheetPageTest@477b4cdf]" started-at="2026-03-05T13:25:48 IST" name="verifyWeeklyTimesheetButton" finished-at="2026-03-05T13:26:15 IST" duration-ms="27042" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyWeeklyTimesheetButton -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.qa.unity.tests.TimeSheetPageTest@477b4cdf]" started-at="2026-03-05T13:26:15 IST" name="tearDown" finished-at="2026-03-05T13:26:15 IST" duration-ms="247" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.qa.unity.tests.TimeSheetPageTest -->
+    </test> <!-- TimeSheetPage Tests -->
+  </suite> <!-- Basic Suite -->
+</testng-results>
